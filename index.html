@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bowling Date Proposal</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Floating Smiles -->
+        <div class="floating-smiles">
+            <div class="smile">😊</div>
+            <div class="smile">🎳</div>
+            <div class="smile">💕</div>
+            <div class="smile">😊</div>
+            <div class="smile">🎳</div>
+        </div>
+
+        <!-- Progress Bar -->
+        <div class="progress-container">
+            <div class="progress-bar" id="progressBar"></div>
+        </div>
+
+        <!-- Welcome Screen -->
+        <div class="screen" id="welcomeScreen">
+            <div class="welcome-content">
+                <div class="bowling-emoji">🎳</div>
+                <h1>Something Special</h1>
+                <p>Hi there! I have a few questions for you...</p>
+                <button class="btn btn-primary" onclick="goToQuestion(1)">Let's Begin!</button>
+            </div>
+        </div>
+
+        <!-- Question 1 -->
+        <div class="screen" id="question1Screen">
+            <div class="question-content">
+                <div class="question-number">Question 1 of 4</div>
+                <h2>Hii Aneesa, Will you go bowling with me?</h2>
+                <div class="buttons-container">
+                    <button class="btn btn-primary" onclick="answer1('Yes')">Yes! 🎳</button>
+                    <button class="btn btn-secondary floating-no" id="noBtn">No :(</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Question 2 -->
+        <div class="screen" id="question2Screen">
+            <div class="question-content">
+                <div class="question-number">Question 2 of 4</div>
+                <h2>Will I have the honour of picking you up?</h2>
+                <div class="buttons-container">
+                    <button class="btn btn-primary" onclick="answer2('Yes')">Yes!</button>
+                    <button class="btn btn-secondary" onclick="answer2('No')">I'll meet you there</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Question 3 -->
+        <div class="screen" id="question3Screen">
+            <div class="question-content">
+                <div class="question-number">Question 3 of 4</div>
+                <h2>What are you thinking for dinner?</h2>
+                <div class="restaurant-grid">
+                    <button class="restaurant-btn" onclick="answer3('Rosa\'s Thai')">Rosa's Thai</button>
+                    <button class="restaurant-btn" onclick="answer3('Thaikun')">Thaikun</button>
+                    <button class="restaurant-btn" onclick="answer3('Tampopo')">Tampopo</button>
+                    <button class="restaurant-btn" onclick="answer3('Etci Mehmet')">Etci Mehmet</button>
+                    <button class="restaurant-btn" onclick="answer3('Evelyns')">Evelyns</button>
+                    <button class="restaurant-btn" onclick="answer3('Zouk')">Zouk</button>
+                    <button class="restaurant-btn" onclick="answer3('Habibi')">Habibi</button>
+                    <button class="restaurant-btn" onclick="answer3('Noir')">Noir</button>
+                    <button class="restaurant-btn" onclick="answer3('Nandos')">Nandos</button>
+                    <button class="restaurant-btn" onclick="answer3('Dishoom')">Dishoom</button>
+                    <button class="restaurant-btn" onclick="answer3('Onda Pasta Bar')">Onda Pasta Bar</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Question 4 -->
+        <div class="screen" id="question4Screen">
+            <div class="question-content">
+                <div class="question-number">Question 4 of 4</div>
+                <h2>Any suggestions for dessert?</h2>
+                <textarea id="dessertInput" placeholder="Share your dessert idea..." rows="4"></textarea>
+                <button class="btn btn-primary" onclick="submitForm()">Submit 💕</button>
+            </div>
+        </div>
+
+        <!-- Success Screen with Confetti -->
+        <div class="screen" id="successScreen">
+            <div class="success-content">
+                <div class="bowling-emoji large">🎳</div>
+                <h1>Yay! It's a date! 💕</h1>
+                <p>Can't wait to go bowling with you!</p>
+                <div class="confetti-container" id="confetti"></div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
